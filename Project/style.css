@@ -19,7 +19,7 @@ form {
   display: flex;
   gap: 10px;
   margin-bottom: 20px;
-  flex-wrap: wrap; /* для маленьких экранов */
+  flex-wrap: wrap; 
 }
 
 input {
@@ -71,7 +71,7 @@ li {
   border-radius: 8px;
   box-shadow: 0 2px 6px rgba(0,0,0,0.1);
   transition: transform 0.1s, box-shadow 0.2s;
-  flex-wrap: wrap; /* перенос элементов внутри задачи на маленьких экранах */
+  flex-wrap: wrap; 
 }
 
 li:hover {
@@ -94,7 +94,6 @@ li span {
   min-width: 100px;
 }
 
-/* --- Кнопки внутри задачи --- */
 li button {
   background-color: transparent;
   color: #555;

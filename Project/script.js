@@ -49,7 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
       .catch(err => console.error(err));
     }
 
-    // Переключение статуса (выполнена/не выполнена)
+    // Переключение статуса 
     if (e.target.classList.contains('toggle')) {
       const isCompleted = li.classList.contains('done') ? 0 : 1;
       fetch('tasks.php', {
