@@ -1,0 +1,131 @@
+/* --- Общие стили --- */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f2f5;
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 0 15px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 2em;
+}
+
+/* --- Форма добавления --- */
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap; /* для маленьких экранов */
+}
+
+input {
+  flex: 1 1 60%;
+  min-width: 120px;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input:focus {
+  border-color: #007bff;
+}
+
+button {
+  flex: 1 1 30%;
+  min-width: 80px;
+  padding: 10px 15px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* --- Список задач --- */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  background: #fff;
+  margin-top: 10px;
+  padding: 12px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.1s, box-shadow 0.2s;
+  flex-wrap: wrap; /* перенос элементов внутри задачи на маленьких экранах */
+}
+
+li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+li.done {
+  background-color: #d1ffd6;
+  color: #555;
+}
+
+li.done span {
+  text-decoration: line-through;
+}
+
+li span {
+  word-break: break-word;
+  flex: 1 1 auto;
+  min-width: 100px;
+}
+
+/* --- Кнопки внутри задачи --- */
+li button {
+  background-color: transparent;
+  color: #555;
+  border: none;
+  font-size: 18px;
+  margin-left: 8px;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+li button:hover {
+  color: #007bff;
+}
+
+/* --- Адаптивность --- */
+@media (max-width: 480px) {
+  form {
+    flex-direction: column;
+  }
+
+  input, button {
+    flex: 1 1 100%;
+  }
+
+  li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  li button {
+    margin-left: 0;
+  }
+}
